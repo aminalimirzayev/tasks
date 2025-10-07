@@ -1,0 +1,1 @@
+Bu qovluq sened ucundur
